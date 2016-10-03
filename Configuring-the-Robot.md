@@ -17,4 +17,4 @@ This routine recalculates sensor thresholds.
 - Take the left sensor off the tape and hit Start.
 - Place the right sensor over the tape and hit Start.
 - Take the right sensor off the tape and hit Start.
-The routine will recalculate and store values for each sensor's threshold.  It will also display those.
+The routine will recalculate and store values for each sensor's threshold.  It will also display those values.
